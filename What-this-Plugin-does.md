@@ -1,6 +1,6 @@
-This plugin makes the following modification to your project...
+This plugin makes a few modifications to your project, which can be manually backed out if required.
 
-#### package.json
+### package.json
 Adds dependencies for `font-awesome`, `bulma`, and `vue-contentservice`.
 
 ### main.js or main.ts
